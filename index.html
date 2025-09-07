@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>포트폴리오 | Your Name</title>
+	<meta name="description" content="모던한 개인 포트폴리오 사이트">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="site-header" id="top">
+		<div class="container nav-container">
+			<a class="logo" href="#top">Do it</a>
+			<button class="nav-toggle" aria-label="메뉴 토글" aria-expanded="false">
+				<span class="bar"></span>
+				<span class="bar"></span>
+				<span class="bar"></span>
+			</button>
+			<nav class="site-nav" aria-label="주 내비게이션">
+				<ul>
+					<li><a href="#projects">Projects</a></li>
+					<li><a href="#contact">Contact</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero" aria-label="소개">
+			<div class="container hero-inner">
+				<h1>안녕하세요, <span class="accent">Your Name</span> 입니다.</h1>
+				<p>웹을 사랑하는 프론트엔드 개발자. 단순하고 세련된 사용자 경험을 만듭니다.</p>
+				<div class="hero-cta">
+					<a class="btn primary" href="#projects">프로젝트 보기</a>
+					<a class="btn" href="#contact">연락하기</a>
+				</div>
+			</div>
+		</section>
+
+		<section id="projects" class="section projects" aria-label="프로젝트">
+			<div class="container">
+				<h2 class="section-title">Projects</h2>
+				<div class="grid">
+					<article class="card">
+						<img src="assets/images/project1.jpg" alt="프로젝트 1 스크린샷">
+						<div class="card-body">
+							<h3>프로젝트 타이틀 1</h3>
+							<p>간단한 설명 텍스트. 사용 기술: HTML, CSS, JS</p>
+							<a class="card-link" href="#" target="_blank" rel="noopener">Demo</a>
+						</div>
+					</article>
+					<article class="card">
+						<img src="assets/images/project2.jpg" alt="프로젝트 2 스크린샷">
+						<div class="card-body">
+							<h3>프로젝트 타이틀 2</h3>
+							<p>간단한 설명 텍스트. 반응형 레이아웃 사례.</p>
+							<a class="card-link" href="#" target="_blank" rel="noopener">Demo</a>
+						</div>
+					</article>
+					<article class="card">
+						<img src="assets/images/project3.jpg" alt="프로젝트 3 스크린샷">
+						<div class="card-body">
+							<h3>프로젝트 타이틀 3</h3>
+							<p>간단한 설명 텍스트. 인터랙션 및 접근성 고려.</p>
+							<a class="card-link" href="#" target="_blank" rel="noopener">Demo</a>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="contact" class="section contact" aria-label="연락처">
+			<div class="container">
+				<h2 class="section-title">Contact</h2>
+				<form id="contactForm" novalidate>
+					<div class="form-row">
+						<label for="name">이름</label>
+						<input id="name" name="name" type="text" placeholder="고강휘" required>
+					</div>
+					<div class="form-row">
+						<label for="email">이메일</label>
+						<input id="email" name="email" type="email" placeholder="you@example.com" required>
+					</div>
+					<div class="form-row">
+						<label for="message">메시지</label>
+						<textarea id="message" name="message" rows="5" placeholder="하고 싶은 말을 적어주세요" required></textarea>
+					</div>
+					<button class="btn primary" type="submit">보내기</button>
+					<p class="form-feedback" role="status" aria-live="polite"></p>
+				</form>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>© <span id="year"></span> Your Name. All rights reserved.</p>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
